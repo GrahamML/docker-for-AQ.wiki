@@ -106,7 +106,7 @@ set KEY_PATH="C:\Users\hoge\.ssh\id_ed25519.ppk"
 @echo on
 %PLINK_PATH% -ssh -i %KEY_PATH% %USER_ID%@%GPU_SERVER% docker exec -i {container_name} /workspace/AQ/AQ --rule=1 --komi=6.5 --lizzie
 ```
-### __katago.bat__
+### __leelaz.bat__
 ```dos
 @echo off
 @echo off
