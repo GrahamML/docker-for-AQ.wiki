@@ -1,6 +1,7 @@
 # 1. Overview
 This wiki explains how to link a built docker image with Lizzie on a client PC.  
-The following system is assumed:
+The following system is assumed:  
+![system](https://github.com/GrahamML/docker_for_AQ/wiki/Communitacion-with-Lizzie/images/Communitacion-with-Lizzie/Fig1.jpg)
 
 # 2. Generating and registering the ssh key pair
 # 2-1. Key pair generation
