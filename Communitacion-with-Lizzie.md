@@ -5,7 +5,7 @@ The following system is assumed:
 
 # 2. Generating and registering the SSH key pair
 Generate a key pair for SSH access from the client PC to the GPU server. Then register the public key to the GPU server.
-# 2-1. Key pair generation
+## 2-1. Key pair generation
 1. Start the PowerShell or Command Prompt on client PC (Windows 10).  
 1. Use the following procedure to generate a key pair. This example uses the Ed25519 signature system to generate a key pair.
 ```PowerShell
@@ -22,7 +22,7 @@ The key fingerprint is:
 ```
 + The generated key is stored under `.ssh` in the user directory. 
 + The public key is `id_ed25519.pub` and the private key is `id_ed25519`. The contents of the public key can be found with a text editor.
-# 2-2. Key registration
+## 2-2. Key registration
 Register the contents of the public key generated above to the GPU server as follows:  
 1. Login to the GPU server via SSH with your username and password.
 1. Write the contents of the public key to ".ssh/authorized_keys" file in your home directory.  
@@ -37,12 +37,12 @@ Register the contents of the public key generated above to the GPU server as fol
 
 # 3. Setup the SSH client (PuTTY)  
 Communication on the client PC side is handled by "PuTTY(plink)". Therefore, it is necessary to install PuTTY and register your SSH private key to it.
-# 3-1. Installation of PuTTY
+## 3-1. Installation of PuTTY
 1. Download the PuTTY [MSI ('Windows Installer')](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). 
 1. Double-click the installer (.msi) to install.
 
  
-# 3-2. Private key registration  
+## 3-2. Private key registration  
 1. Start the "puttygen.exe". The following panel will open. Press the "Load" button.  
 ![Key_Load](https://github.com/GrahamML/docker_for_AQ/wiki/images/Communitacion-with-Lizzie/Fig2.png)
 1. Give the location of the private key (`C:\Users\foo\.ssh\id_ed25519`) generated above.  
