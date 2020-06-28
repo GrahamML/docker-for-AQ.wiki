@@ -119,12 +119,13 @@ set KEY_PATH="C:\Users\hoge\.ssh\id_ed25519.ppk"
 %PLINK_PATH% -ssh -i %KEY_PATH% %USER_ID%@%GPU_SERVER% docker exec -i {container_name} /workspace/leela-zero/build/leelaz --gtp --lagbuffer 0 --threads 2 --weights /workspace/leela-zero/build/best-network
 ```
 The meanings of the variables and definitions are as follows:
-+ GPU_SERVER: IP address or domain name of GPU server (e.g. `GPU_SEVR=192.168.0.1`).  
++ GPU_SERVER: IP address or domain name of GPU server. (e.g. `GPU_SEVR=192.168.0.1`) 
 + USER_ID: User ID of GPU server. (e.g. `USER_ID=foo`)
 + PLINK_PATH: Path to "plink.exe" included in PuTTY installed above.
 + KEY_PATH: Path to the private key generated above.
 + docker exec -i: Run the new command in the container launched on the GPU server. See the [docker manual](https://docs.docker.com/engine/reference/commandline/exec/) for details.
-+ {container_name}: The name of the container on the GPU server
-+ `/workspace/katago/katago`: Katago launch command  
-+ `/workspace/AQ/AQ`: AQ  launch command 
-+ `/workspace/leela-zero/build/leelaz`: Leela-zero launch command
++ {container_name}: The name of the container on the GPU server.
++ `/workspace/katago/katago`: Katago launch command.  
++ `/workspace/AQ/AQ`: AQ  launch command. 
++ `/workspace/leela-zero/build/leelaz`: Leela-zero launch command.
++ Change the arguments of each launch command to suit your needs. (e.g. `--komi=6.5` of AQ)
