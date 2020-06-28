@@ -75,14 +75,14 @@ Install the Lizzie on the client PC and set it up to enable GTP communication wi
     ],
     ```
 1. Or you can set it in "Settings -> Engine" in the menu of Lezzie.  
-![Engine](https://github.com/GrahamML/docker_for_AQ/wiki/images/Communitacion-with-Lizzie/Fig5.png)
+![Engine](https://github.com/GrahamML/docker_for_AQ/wiki/images/Communitacion-with-Lizzie/Fig4.png)
 1. Create a folder named "engine" under the Lizzie folder and put the `katago.bat`, `aq.bat` and `leelaz.bat` files defined above in it.  
-![Dir](https://github.com/GrahamML/docker_for_AQ/wiki/images/Communitacion-with-Lizzie/Fig4.png)
+![Dir](https://github.com/GrahamML/docker_for_AQ/wiki/images/Communitacion-with-Lizzie/Fig5.png)
 1. Create each .bat file as follows.
 1. For the first time, double click on these *.bat files and confirm in the command prompt window that they launch successfully. 
 1. After the batch processing progresses, it will stop while waiting for GTP commands, so stop it with Ctrl-C.
-1. Start the Lizzie (`lizzie.jar`) and select the engine from the menu.
-![Select](https://github.com/GrahamML/docker_for_AQ/wiki/images/Communitacion-with-Lizzie/Fig8.png)
+1. Start the Lizzie (`lizzie.jar`) and select the engine from the menu. 
+![Select](https://github.com/GrahamML/docker_for_AQ/wiki/images/Communitacion-with-Lizzie/Fig7.png)
 
 ### __katago.bat__
 ```dos
