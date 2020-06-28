@@ -47,7 +47,7 @@ Communication on the client PC side is handled by "PuTTY(plink)". Therefore, it 
 ![Key_Load](https://github.com/GrahamML/docker_for_AQ/wiki/images/Communitacion-with-Lizzie/Fig2.png)
 1. Give the location of the private key (`C:\Users\foo\.ssh\id_ed25519`) generated above.  
 Note: Set the file type filter to "All Files".
-1. The read private key is converted to PuTTY format. Press the "Save Private key" button to save the PuTTY format private key.
+1. The read private key is converted to PuTTY format. Press the "Save Private key" button to save the PuTTY format private key.  
 ![Key_Save](https://github.com/GrahamML/docker_for_AQ/wiki/images/Communitacion-with-Lizzie/Fig3.png)
 1. Specify `C:\Users\foo\.ssh\id_ed25519.ppk` as the file name to save.
 1. Close the "PuTTY Key Generator" panel.
