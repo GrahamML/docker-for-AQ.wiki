@@ -54,7 +54,7 @@ Note: Set the file type filter to "All Files".
 # 4. Setup the Lizzie 
 Install the Lizzie on the client PC and set it up to enable GTP communication with the GPU server container via SSH.
 ## 4-1. Installation of Lizzie
-1. Download the [release package](https://github.com/featurecat/lizzie/releases/tag/0.7.2) of the Lizzie. One of the following files depending on the environment of your PC.  
+1. Download the [release package](https://github.com/featurecat/lizzie/releases) of the Lizzie. One of the following files depending on the environment of your PC.  
 &emsp;`Lizzie.x.y.z.Windows.x64.CPU.zip`  
 &emsp;`Lizzie.x.y.z.Windows.x64.GPU.zip`
 1. Unzip the downloaded package.
